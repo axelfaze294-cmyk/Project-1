@@ -1,0 +1,190 @@
+{
+  "success": true,
+  "data": {
+    "site": {
+      "name": "Eventify",
+      "tagline": "Event discovery, registration, and management"
+    },
+    "navigation": [
+      {
+        "label": "Home",
+        "href": "index.html"
+      },
+      {
+        "label": "Events",
+        "href": "events.html"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      },
+      {
+        "label": "My Ticket",
+        "href": "ticket.html"
+      },
+      {
+        "label": "Organizer Dashboard",
+        "href": "dashboard.html",
+        "style": "button"
+      }
+    ],
+    "hero": {
+      "title": "Find events you'll love. Manage the ones you host.",
+      "subtitle": "Browse upcoming events, register in seconds, or create and manage your own as an organizer.",
+      "search": {
+        "action": "events.html",
+        "method": "GET",
+        "queryParameter": "q",
+        "placeholder": "Search by event title or location",
+        "buttonLabel": "Search Events"
+      }
+    },
+    "stats": {
+      "totalEvents": 10,
+      "upcomingEvents": 8,
+      "freeEvents": 2,
+      "categories": [
+        {
+          "name": "Art",
+          "count": 1
+        },
+        {
+          "name": "Business",
+          "count": 2
+        },
+        {
+          "name": "Education",
+          "count": 1
+        },
+        {
+          "name": "Food",
+          "count": 1
+        },
+        {
+          "name": "Music",
+          "count": 2
+        },
+        {
+          "name": "Sports",
+          "count": 1
+        },
+        {
+          "name": "Technology",
+          "count": 2
+        }
+      ]
+    },
+    "featuredEvents": {
+      "heading": "Featured Events",
+      "viewAll": {
+        "label": "View all events",
+        "href": "events.html"
+      },
+      "count": 3,
+      "items": [
+        {
+          "id": 2,
+          "title": "Dhaka Music Festival",
+          "category": "Music",
+          "date": "2026-11-25",
+          "location": "Dhaka",
+          "price": 800,
+          "priceLabel": "৳800",
+          "image": "images/events/music.svg",
+          "description": "An evening of live music from local bands and solo artists, with food stalls on site.",
+          "capacity": 200,
+          "ticketsLeft": 200,
+          "availability": "available",
+          "links": {
+            "details": "event-details.html?id=2",
+            "register": "register.html?id=2"
+          }
+        },
+        {
+          "id": 6,
+          "title": "Sylhet Street Food Carnival",
+          "category": "Food",
+          "date": "2026-11-28",
+          "location": "Sylhet",
+          "price": 200,
+          "priceLabel": "৳200",
+          "image": "images/events/food.svg",
+          "description": "Over forty vendors serving regional dishes, desserts, and tea, plus live cooking demonstrations.",
+          "capacity": 300,
+          "ticketsLeft": 300,
+          "availability": "available",
+          "links": {
+            "details": "event-details.html?id=6",
+            "register": "register.html?id=6"
+          }
+        },
+        {
+          "id": 4,
+          "title": "Contemporary Art Exhibition",
+          "category": "Art",
+          "date": "2026-12-03",
+          "location": "Dhaka",
+          "price": 0,
+          "priceLabel": "Free",
+          "image": "images/events/art.svg",
+          "description": "Paintings, sculpture, and mixed media from emerging Bangladeshi artists, with a guided tour at noon.",
+          "capacity": 150,
+          "ticketsLeft": 150,
+          "availability": "available",
+          "links": {
+            "details": "event-details.html?id=4",
+            "register": "register.html?id=4"
+          }
+        }
+      ]
+    },
+    "about": {
+      "heading": "About Eventify",
+      "text": "Eventify is a simple platform that connects people with events. Attendees can search, filter, and register. Organizers can create events, update details, and see who has signed up.",
+      "points": [
+        {
+          "audience": "For attendees",
+          "text": "browse, search, and register for events."
+        },
+        {
+          "audience": "For organizers",
+          "text": "create, edit, and delete events."
+        },
+        {
+          "audience": "Demo project",
+          "text": "sample data only, no real payments or emails."
+        }
+      ]
+    },
+    "contact": {
+      "heading": "Contact",
+      "message": "Questions about Eventify?",
+      "email": "hello@eventify.example"
+    },
+    "footer": {
+      "copyright": "© 2026 Eventify. A front-end demo project.",
+      "links": [
+        {
+          "label": "Home",
+          "href": "index.html"
+        },
+        {
+          "label": "Events",
+          "href": "events.html"
+        },
+        {
+          "label": "Dashboard",
+          "href": "dashboard.html"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "generatedAt": "2026-11-25T04:40:30.694Z",
+    "version": "1.0.0"
+  }
+}
